@@ -1,1 +1,1 @@
-# My own scripts for CyberCorpus, etc.
+# My scripts for CyberCorpus, etc.
