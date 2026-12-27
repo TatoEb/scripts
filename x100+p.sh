@@ -53,7 +53,7 @@ cd ~/x100-for-docker/put-your-ovpn-files-here/
 
 sed -i -E "
   s/\r$//;  # фікс Windows CRLF
-  s/initialDistressScale=100/initialDistressScale=3500/;
+  s/initialDistressScale=100/initialDistressScale=4500/;
   s/maxDistressScale=20480/maxDistressScale=100000/;
   s/delayAfterSessionMinDuration=15/delayAfterSessionMinDuration=0/;
   s/delayAfterSessionMaxDuration=45/delayAfterSessionMaxDuration=2/;
