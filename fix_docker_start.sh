@@ -90,5 +90,5 @@ docker info 2>/dev/null | grep -i 'containerd version' || true
 echo "[4/4] Cleaning screen sessions and launching X100..."
 screen -wipe || true
 cd /root
-sleep 2
+sleep 3
 exec ./X100.sh
